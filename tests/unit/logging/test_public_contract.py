@@ -2,14 +2,11 @@ from __future__ import annotations
 
 import importlib.machinery
 import logging
-from collections.abc import Callable
 
 from dank_mids import logging as dank_logging
 from dank_mids.logging import CLogger, get_c_logger, use_c_logger_class
 
-_NATIVE_SUFFIXES = tuple(
-    dict.fromkeys((*importlib.machinery.EXTENSION_SUFFIXES, ".so", ".pyd"))
-)
+_NATIVE_SUFFIXES = tuple(dict.fromkeys((*importlib.machinery.EXTENSION_SUFFIXES, ".so", ".pyd")))
 
 
 def test_logging_parity_suite_runs_against_compiled_logging_extension() -> None:
