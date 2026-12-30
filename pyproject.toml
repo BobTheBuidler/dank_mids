@@ -30,7 +30,7 @@ dependencies = [
     "librt>=0.11,<1",
     "multicall>=0.6.2,<1",
     "typed-envs==0.2.4",
-    "web3>=7,<8",
+    "web3>=8,<9",
 ]
 
 [project.urls]
